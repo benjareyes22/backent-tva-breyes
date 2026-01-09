@@ -1,0 +1,28 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000b\u0000a\u0000c\u0000k\u0000e\u0000n\u0000t\u0000-\u0000t\u0000v\u0000a\u0000-\u0000b\u0000r\u0000e\u0000y\u0000e\u0000s\u0000\r\u0000 \u0000",
+  "main": "index.js",
+   "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benjareyes22/backent-tva-breyes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/benjareyes22/backent-tva-breyes/issues"
+  },
+  "homepage": "https://github.com/benjareyes22/backent-tva-breyes#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
